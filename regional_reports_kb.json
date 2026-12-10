@@ -1,0 +1,601 @@
+{
+  "schema_version": "jabba_regional_kb_v1",
+  "source_lab": "Jabba Soil Laboratories (Ntinda, Kampala)",
+  "districts": {
+    "KLG": {
+      "name": "Kalungu",
+      "region_report_name": "Masaka Region (Kalungu, Kyotera, Lwengo)",
+      "report_ref": "JEL/MAK_AI/26/001-100",
+      "issue_no": "003",
+      "issued_date": "11/11/2026",
+      "subregion": "Greater Masaka (Central)",
+      "lat": -0.0953,
+      "lon": 31.7651,
+      "main_crops": ["Robusta Coffee"],
+      "default_crop": "Robusta Coffee",
+      "lime_ph_threshold": 5.0,
+      "ideal_ph_by_crop": {"Robusta Coffee": [5.0, 6.0]},
+      "lab_interpretations": [
+        "Soil pH ranged from 4.40–6.81 (mean 5.40); ideal pH for Robusta coffee is 5.0–6.0. 6/32 samples are below 5.0 (acidic), where phosphorus becomes fixed, Aluminium toxicity increases, and uptake of N, K, Ca, and Mg is reduced.",
+        "Electrical Conductivity: All 32 samples are below 300 uS/cm (low/optimum). No salinity or salt accumulation problem; soils are safe for fertilizer and manure with no risk of salt burn to coffee seedlings.",
+        "Moisture content: Most samples ranged between 8–15%, indicating adequate moisture at sampling; sandy clay texture retains moisture while draining well.",
+        "Nitrate Nitrogen: 30/32 samples were low (only KLG 05 and KLG 24 optimum). Severe, widespread N deficiency explains poor vegetative growth, yellowing leaves, and low yields; acidity also slows OM mineralization into N.",
+        "Phosphorus ranged from 1.0–47.3 mg/kg (23 low, 7 optimum). Low P restricts root development, flowering, and fruit set.",
+        "Potassium is highly variable field-to-field (62% low), reflecting uneven fertilizer/manure use. Low K leads to small, poor-quality coffee beans and weaker resistance to CBD and leaf rust.",
+        "Organic matter: Mostly moderate; maintain with mulch, manure, and compost to buffer acidity and slow-release N, P, and K.",
+        "Soil texture: Dominated by Sandy Clay (SC) and Sandy Clay Loam (SCL) with some CL and SL — good for coffee, though sandy components leach N and K during heavy rains."
+      ],
+      "lab_recommendations": [
+        "Apply agricultural lime such as Calcigrow (>200 g/tree) on fields with pH < 5.0; mix with fertilizer at transplanting or during top-dressing.",
+        "Apply high-P, low-acidifying fertilizers (TSP 46% P, Yara Microp 29% P, or Rock Phosphate 20%) combined with lime on deficient fields — prioritize young coffee or transplanting.",
+        "For N-only deficient fields, apply CAN 26% N or NPK 25:5:5 in 2 splits (150–200 g per split).",
+        "For K-only deficient fields, add MOP 60% K.",
+        "For fields deficient in both N and K, apply NPK Expresso (22:6:12), Potassium Nitrate (13:0:46), or NPK 15:9:20 in 2 splits.",
+        "Maintain organic matter with 10–15 kg/tree of well-decomposed manure/compost and mulch with coffee husks or dry grasses."
+      ],
+      "regional_conclusion": "Masaka soils are generally suitable for coffee in texture with moderate organic matter and no salinity, but are acidic and deficient in N (95%) and P across most fields and K in 58%. Because ~90% of fields are mature coffee (≥2.5 yrs), the main productivity bottleneck is fertility management — liming and replacing N and K removed by harvests."
+    },
+    "KYT": {
+      "name": "Kyotera",
+      "region_report_name": "Masaka Region (Kalungu, Kyotera, Lwengo)",
+      "report_ref": "JEL/MAK_AI/26/001-100",
+      "issue_no": "003",
+      "issued_date": "11/11/2026",
+      "subregion": "Greater Masaka (Central)",
+      "lat": -0.6500,
+      "lon": 31.5333,
+      "main_crops": ["Robusta Coffee"],
+      "default_crop": "Robusta Coffee",
+      "lime_ph_threshold": 5.0,
+      "ideal_ph_by_crop": {"Robusta Coffee": [5.0, 6.0]},
+      "lab_interpretations": [
+        "Soil pH: 6 samples were acidic (<5.0), 5 alkaline/high, and 25 optimum for Robusta coffee (5.0–6.0). Acidic fields need agricultural lime.",
+        "Electrical Conductivity: Two samples (KYT 12, KYT 31) exceeded 300 uS/cm, likely from recent fertilizer/manure application or irrigation salt buildup; all others are safe (<300 uS/cm).",
+        "Moisture ranged from 7.8–18.45% (mostly 8–15%), adequate at sampling.",
+        "Nitrate Nitrogen: 34/36 samples (94%) were low (<20 mg/kg), with only 2 optimum — widespread N build-up is needed.",
+        "Phosphorus: 25 low (69%), 7 optimum, 1 high, and 3 very high (recent heavy P fertilization).",
+        "Potassium: 50% of coffee fields were low, while 3 were in extreme excess, showing uneven fertilizer/manure/ash use.",
+        "Organic matter: Over 86% of samples had moderate to high organic matter.",
+        "Soil texture: Dominated by Sandy Clay (SC) and Clay Loam (CL), with Sandy Loam (SL), SCL, and several pure Sand (S) plots prone to leaching."
+      ],
+      "lab_recommendations": [
+        "Correct low pH (<5.0) with agricultural lime (>200 g of Calcigrow per tree).",
+        "Apply Nitrogen across deficient fields using CAN 26% or NPK 25:5:5 in split applications during the season.",
+        "Apply TSP 46%, Yara Microp 29%, or SSP 20% on P-deficient fields, especially in young coffee or at transplanting.",
+        "Add MOP 60% K or SOP 50% K to amend potassium deficiency.",
+        "For mature coffee deficient in both N and K, use NPK Expresso (22:6:12) or Potassium Nitrate (13:0:46) split into 2 applications.",
+        "On sandy soils (e.g., KYT 06, 19, 20, 21, 23, 28), apply heavy mulch and split fertilizer into 3 small doses to avoid leaching."
+      ],
+      "regional_conclusion": "Masaka soils are generally suitable for coffee in texture with moderate organic matter and no general salinity, but are constrained by localized acidity and severe N (94%) and P (69%) deficiencies. Mature coffee requires targeted liming, split N+K replacement, and 3-split dosing with heavy mulch on pure sandy gardens."
+    },
+    "LW": {
+      "name": "Lwengo",
+      "region_report_name": "Masaka Region (Kalungu, Kyotera, Lwengo)",
+      "report_ref": "JEL/MAK_AI/26/001-100",
+      "issue_no": "003",
+      "issued_date": "11/11/2026",
+      "subregion": "Greater Masaka (Central)",
+      "lat": -0.4167,
+      "lon": 31.4000,
+      "main_crops": ["Robusta Coffee"],
+      "default_crop": "Robusta Coffee",
+      "lime_ph_threshold": 5.0,
+      "ideal_ph_by_crop": {"Robusta Coffee": [5.0, 6.0]},
+      "lab_interpretations": [
+        "Soil pH: Generally acidic with ~50% of fields (16/32) below the 5.0–6.0 optimum for Robusta coffee, causing nutrient lock-up, reduced microbial activity, and Aluminium toxicity.",
+        "Phosphorus: ~18/32 samples were low (<20 mg/kg), risking stunted root growth and poor fruit set.",
+        "Nitrate Nitrogen: ~98% of samples were N-deficient (<20 mg/kg), causing yellowing leaves, poor flowering, and low berry yield.",
+        "Potassium: 20/32 samples were K-deficient (<100 mg/kg) while 12 were optimum to very high.",
+        "Organic matter: 94% of samples were optimum to high (only 2 low).",
+        "Soil texture: Dominated by Sandy Clay (SC) and Sandy Clay Loam (SCL), with CL, SL, and 1 pure sand field."
+      ],
+      "lab_recommendations": [
+        "Adequate liming is needed on acidic fields (<pH 5.0): apply Calcigrow granules (>200 g/tree) mixed with fertilizer at transplanting or top-dressing.",
+        "Apply high-P fertilizers (TSP 46%, NPK Panda Power 25% P, or Yara Microp 29% P) in deficient areas, especially for young coffee.",
+        "Fix widespread Nitrogen deficiency with CAN 26% or NPK 25:5:5 in 2 splits (150–200 g per split).",
+        "Add wood ash, MOP 60% K, or SOP 50% K to supplement potassium in deficient areas.",
+        "Alternatively, apply a compound N+K fertilizer such as NPK Expresso (22:6:12) or Potassium Nitrate (13:0:46) in 2 splits."
+      ],
+      "regional_conclusion": "Lwengo coffee soils have strong organic matter (94% optimum/high) and good texture, but half of sampled fields are acidic (<5.0) and nearly all (98%) are N-deficient. Combining Calcigrow liming with split N+K nutrition is the highest-impact yield intervention."
+    },
+    "BUL": {
+      "name": "Bulambuli",
+      "region_report_name": "Mbale / Mt. Elgon Region (Bulambuli, Mbale, Namisindwa)",
+      "report_ref": "JEL/MAK_AI/26/101-200",
+      "issue_no": "003",
+      "issued_date": "11/11/2026",
+      "subregion": "Bugisu / Mt. Elgon",
+      "lat": 1.2167,
+      "lon": 34.3833,
+      "main_crops": ["Bananas", "Arabica Coffee", "Beans", "Maize"],
+      "default_crop": "Arabica Coffee",
+      "lime_ph_threshold": 5.5,
+      "ideal_ph_by_crop": {
+        "Arabica Coffee": [5.4, 6.0],
+        "Bananas": [5.6, 7.5],
+        "Maize": [6.0, 7.2],
+        "Beans": [6.0, 7.0]
+      },
+      "lab_interpretations": [
+        "Soil pH: Generally optimum (mean 5.60). Optimum for Arabica coffee (5.4–6.0) in all 30 fields; only 9/30 fields fall below 5.5 for maize (6.0–7.2), beans (6.0–7.0), and bananas (5.6–7.5).",
+        "Electrical Conductivity: All 30 samples are below 300 uS/cm — zero salinity risk, safe even for salt-sensitive beans.",
+        "Moisture content: Good range (7.8–24.8%, low in only 2 fields), supporting moisture-demanding bananas.",
+        "Nitrate Nitrogen: Severe and universal deficiency — 0/30 fields reached 20 mg/kg. Maize and bananas are heavy N feeders.",
+        "Phosphorus: Generally optimum to high/excess (30%+ high/excess). Excess P can lock up Zinc and Iron, causing yellow leaves in maize and beans even when N is added.",
+        "Potassium: Highly variable and low in 17/30 fields — critical for banana bunch filling.",
+        "Organic matter & Texture: Moderate-to-high OM supported by banana leaves and crop residues; SC/SCL textures offer good drainage and root penetration."
+      ],
+      "lab_recommendations": [
+        "Apply agricultural lime (e.g., Calcigrow) specifically on maize, beans, and banana fields with pH < 5.5 to raise pH above 6.0 (not required for Arabica coffee in optimum 5.4–6.0 fields).",
+        "All fields: Apply CAN 26% N or NPK 25:5:5 in 2 splits — 50 kg/acre for maize, or 150–200 g/tree for Arabica coffee and banana mats.",
+        "Bananas: Apply MOP 60% K or wood ash at 300 g/mat per season on low-K fields.",
+        "Arabica Coffee: Use NPK 22:6:12 or CAN + MOP at 200 g/tree for mature coffee deficient in N & K; add TSP/DAP only for young coffee or verified P-deficient plots (avoid excess P where P is already high).",
+        "Maize: Apply TSP 46% P or Yara Microp 29% at planting ONLY on P-deficient fields (watch for Zn/Fe lock-up on high-P fields).",
+        "Beans: Beans fix their own N — apply TSP 46% P (on low-P plots) and MOP 60% K; maintain OM with decomposed manure, banana leaves, and coffee husks."
+      ],
+      "regional_conclusion": "Bulambuli has favorable pH (mean 5.60) and abundant natural phosphorus (30%+ high), but severe N depletion (100% low, partly worsened by rainy-season leaching) and 57% K deficiency. Focus investment on split N and K (especially MOP for bananas) and avoid unnecessary P fertilization."
+    },
+    "MBL": {
+      "name": "Mbale",
+      "region_report_name": "Mbale / Mt. Elgon Region (Bulambuli, Mbale, Namisindwa)",
+      "report_ref": "JEL/MAK_AI/26/101-200",
+      "issue_no": "003",
+      "issued_date": "11/11/2026",
+      "subregion": "Bugisu / Mt. Elgon",
+      "lat": 1.0821,
+      "lon": 34.1750,
+      "main_crops": ["Bananas", "Arabica Coffee", "Beans", "Maize"],
+      "default_crop": "Arabica Coffee",
+      "lime_ph_threshold": 5.5,
+      "ideal_ph_by_crop": {
+        "Arabica Coffee": [5.4, 6.0],
+        "Bananas": [5.6, 7.5],
+        "Maize": [6.0, 7.2],
+        "Beans": [6.0, 7.0]
+      },
+      "lab_interpretations": [
+        "Soil pH: Most acidic district in the Mt. Elgon cluster (mean 5.12) — 24/40 samples (60%) are below pH 5.5, causing Aluminium toxicity and phosphorus lock-up.",
+        "Electrical Conductivity: Low salt levels (<300 uS/cm) across all fields — safe for all crops including beans.",
+        "Moisture content & Organic matter: Both optimum to high, well suited for bananas, coffee, beans, and maize.",
+        "Nitrate Nitrogen: Generally low across nearly all fields (39/40 low).",
+        "Phosphorus: ~77% of tested soils are deficient in phosphorus, aggravated by acidity.",
+        "Potassium: 23/40 fields are low in potassium."
+      ],
+      "lab_recommendations": [
+        "Lime first: Apply Calcigrow on all fields with pH < 5.5 to raise pH into the optimum range and unlock bound phosphorus.",
+        "Maize: Mix TSP 46% P or NPK Panda Power with Calcigrow at planting, then top-dress with CAN 26%.",
+        "Bananas: Apply high-potassium fertilizer such as Potassium Nitrate (13:0:46) or MOP 60% K on low-K mats.",
+        "Arabica Coffee: After liming, apply NPK Expresso (22:6:12) or CAN + TSP at 200 g/tree.",
+        "Beans: Apply lime first, then add TSP 46% P and MOP 60% K.",
+        "Maintain organic matter with 10 kg/tree/year of farmyard manure or compost for coffee and bananas."
+      ],
+      "regional_conclusion": "Mbale is the most acidic district in the Mt. Elgon cluster (mean pH 5.12; 60% < 5.5) with widespread N, P (77%), and K deficits driven by acidity locking up P. Liming with Calcigrow prior to or alongside P/N/K fertilization is essential."
+    },
+    "NAM": {
+      "name": "Namisindwa",
+      "region_report_name": "Mbale / Mt. Elgon Region (Bulambuli, Mbale, Namisindwa)",
+      "report_ref": "JEL/MAK_AI/26/101-200",
+      "issue_no": "003",
+      "issued_date": "11/11/2026",
+      "subregion": "Bugisu / Mt. Elgon",
+      "lat": 0.8333,
+      "lon": 34.3667,
+      "main_crops": ["Bananas", "Arabica Coffee", "Beans", "Maize"],
+      "default_crop": "Arabica Coffee",
+      "lime_ph_threshold": 5.5,
+      "ideal_ph_by_crop": {
+        "Arabica Coffee": [5.4, 6.0],
+        "Bananas": [5.6, 7.5],
+        "Maize": [6.0, 7.2],
+        "Beans": [6.0, 7.0]
+      },
+      "lab_interpretations": [
+        "Soil pH: Favorable average of 5.60 (range 4.57–6.31); only 6/30 samples are below 5.5.",
+        "Electrical Conductivity: All samples below 300 uS/cm — no salinity problem.",
+        "Moisture content: Mean 18.5% (range 8.2–29.8%), very favorable for bananas and coffee.",
+        "Nitrate Nitrogen: 30/30 samples (100%) are deficient (7.8–17.6 mg/kg) — requires large N build-up.",
+        "Phosphorus: 26/30 samples (87%) are low (<20 mg/kg) — major P build-up needed.",
+        "Potassium: 15/30 (~50%) are low while 10 are high or very high — apply selectively.",
+        "Organic matter & Texture: Good OM (mostly optimum/high); SC and SCL dominate with some CL, SL, and S."
+      ],
+      "lab_recommendations": [
+        "Apply agricultural lime (Calcigrow) selectively only on fields with pH < 5.5.",
+        "Maize: Apply TSP 46% P at planting followed by CAN 26% N 2–3 weeks after planting.",
+        "Bananas: Apply MOP 300 g/mat + CAN 200 g/mat on low-K fields, or compound Potassium Nitrate (13:0:46).",
+        "Arabica Coffee: Use NPK 22:6:12 or CAN + MOP at 200 g/tree.",
+        "Beans: Apply TSP only on low-P fields; do NOT apply mineral nitrogen — soak bean seeds in Rhizobia inoculum before planting to boost nodulation."
+      ],
+      "regional_conclusion": "Namisindwa has good soil pH (mean 5.60), healthy organic matter, and no salinity, but suffers severe Nitrogen (100% low) and Phosphorus (87% low) depletion. Targeted P at planting, split N/K for coffee/bananas/maize, and Rhizobia inoculation for beans are top priorities."
+    },
+    "IG": {
+      "name": "Iganga",
+      "region_report_name": "Busoga Region (Iganga, Luuka, Bugweri)",
+      "report_ref": "JEL/MAK_AI/26/201-300",
+      "issue_no": "003",
+      "issued_date": "12/11/2026",
+      "subregion": "Busoga (Eastern)",
+      "lat": 0.6092,
+      "lon": 33.4686,
+      "main_crops": ["Maize", "Groundnuts", "Coffee"],
+      "default_crop": "Maize",
+      "lime_ph_threshold": 5.5,
+      "ideal_ph_by_crop": {
+        "Coffee": [5.0, 6.0],
+        "Groundnuts": [6.0, 6.8],
+        "Maize": [6.0, 7.2]
+      },
+      "lab_interpretations": [
+        "Soil pH: Mean 5.82 (range 5.18–6.61), slightly acidic to neutral and broadly suitable for coffee (5.0–6.0), groundnuts (6.0–6.8), and maize (6.0–7.2).",
+        "Electrical Conductivity: Optimal (<300 uS/cm) in 39/40 samples (only one elevated reading at 628 uS/cm) — no widespread salinity risk.",
+        "Nitrate Nitrogen: Severely deficient — 92.5% (37/40) low (<20 mg/kg, mean 14.34 mg/kg).",
+        "Available Phosphorus: Predominantly low — 87.5% (35/40) below 20 mg/kg (mean 12.06 mg/kg).",
+        "Potassium: Highly variable (mean 159.1 mg/kg): 32.5% low, 35% optimum, 32.5% high/excessive.",
+        "Organic Matter & Texture: Healthy OM (mean 4.29%, 87.5% ≥3.0%); fine-to-medium textures (CL, SC, SCL) with moderate moisture retention (mean 11.6%)."
+      ],
+      "lab_recommendations": [
+        "Apply agricultural lime selectively on moderately acidic plots with pH < 5.5.",
+        "Nitrogen & Phosphorus replenishment: Apply Panda Power (25% P) or TSP 46% P at planting and top-dress with CAN (26% N) or NPK (25:5:5) to fix widespread N and P deficiencies.",
+        "Potassium: Apply Muriate of Potash (MOP) ONLY to low-K fields (<100 mg/kg) to avoid imbalances on fields already high in K.",
+        "Incorporate compost or farmyard manure on sandy, low-OM fields to boost water and nutrient holding capacity."
+      ],
+      "regional_conclusion": "Iganga has favorable pH (mean 5.82), healthy OM, and no salinity, making targeted N and P supplementation (TSP/Panda Power + CAN) alongside selective liming (<5.5) and field-specific K application the key yield drivers."
+    },
+    "LK": {
+      "name": "Luuka",
+      "region_report_name": "Busoga Region (Iganga, Luuka, Bugweri)",
+      "report_ref": "JEL/MAK_AI/26/201-300",
+      "issue_no": "003",
+      "issued_date": "12/11/2026",
+      "subregion": "Busoga (Eastern)",
+      "lat": 0.7250,
+      "lon": 33.3050,
+      "main_crops": ["Maize", "Groundnuts", "Coffee"],
+      "default_crop": "Coffee",
+      "lime_ph_threshold": 5.5,
+      "ideal_ph_by_crop": {
+        "Coffee": [5.0, 6.0],
+        "Groundnuts": [6.0, 6.8],
+        "Maize": [6.0, 7.2]
+      },
+      "lab_interpretations": [
+        "Soil pH: Highest acidity in Busoga (mean 5.20, range 4.31–6.41); 74.2% (23/31) have pH < 5.5, locking up phosphorus and reducing nutrient uptake in coffee and maize.",
+        "Electrical Conductivity: All samples optimal (<300 uS/cm, mean 150.2 uS/cm) — zero salinity stress.",
+        "Nitrate Nitrogen: Low in 90.3% of samples (28/31, mean 15.0 mg/kg).",
+        "Available Phosphorus: Low in 87.1% of samples (27/31, mean 14.2 mg/kg).",
+        "Potassium: Mean 116.1 mg/kg — 41.9% low and 41.9% optimum.",
+        "Organic Matter & Texture: Strong OM (mean 4.90%, 93.5% ≥3.0%); Clay Loam (CL) dominates with the highest average moisture (14.0%) in Busoga."
+      ],
+      "lab_recommendations": [
+        "Broad-scale Agricultural Liming: Broadcast Calcigrow or calcitic/dolomitic lime on all plots with pH < 5.5 before fertilizer investment to unlock bound phosphorus.",
+        "Apply TSP 46% P at planting to address widespread phosphorus deficits.",
+        "Use CAN 26% or NPK 25:5:5 in 2 splits during the growing season to boost nitrogen.",
+        "Apply MOP 60% K selectively to low-K fields (<100 mg/kg).",
+        "Maintain surface mulching in coffee/banana fields while ensuring proper drainage on heavy clay loam plots where moisture exceeds 20%."
+      ],
+      "regional_conclusion": "Luuka requires immediate, broad-scale liming (74% < pH 5.5) before mineral fertilizer investment, paired with TSP + split CAN/NPK 25:5:5 and drainage management on heavy clay loams."
+    },
+    "BG": {
+      "name": "Bugweri",
+      "region_report_name": "Busoga Region (Iganga, Luuka, Bugweri)",
+      "report_ref": "JEL/MAK_AI/26/201-300",
+      "issue_no": "003",
+      "issued_date": "12/11/2026",
+      "subregion": "Busoga (Eastern)",
+      "lat": 0.6167,
+      "lon": 33.6167,
+      "main_crops": ["Maize", "Groundnuts", "Coffee"],
+      "default_crop": "Maize",
+      "lime_ph_threshold": 5.5,
+      "ideal_ph_by_crop": {
+        "Coffee": [5.0, 6.0],
+        "Groundnuts": [6.0, 6.8],
+        "Maize": [6.0, 7.2]
+      },
+      "lab_interpretations": [
+        "Soil pH: Most favorable pH in Busoga (mean 6.00); 93.1% of samples sit within 5.5–6.62 (only extreme outlier BG 01 at pH 3.75 and BG 05 at 5.47).",
+        "Electrical Conductivity: Optimal in 28/29 fields (mean 160 uS/cm), with a single elevated reading in BG 13 (581 uS/cm).",
+        "Macronutrients (N, P, K): Severe depletion — 93.1% low N (mean 12.3 mg/kg), 82.8% low P (mean 11.0 mg/kg), and 48.3% low K (lowest K mean in Busoga at 106.2 mg/kg).",
+        "Organic Matter, Moisture & Texture: Mean OM 4.58% (82.8% ≥3.0%), but isolated sandy fields drop to 0.59–2.92%. Lighter Sandy Loam (SL) and SCL textures yield lower moisture retention (mean 9.94%)."
+      ],
+      "lab_recommendations": [
+        "Do NOT apply blanket lime — apply heavy agricultural lime only on isolated strongly acidic plots (e.g., pH < 5.5 / BG 01 at pH 3.75).",
+        "Complete NPK Fertilization: Prioritize compound NPK fertilizers (NPK 17:17:17 or NPK 20:10:10) supplemented with CAN and MOP to simultaneously rebuild depleted N, P, and K reserves.",
+        "Apply heavy organic mulches, compost, or well-rotted manure — especially on sandy and low-OM plots (<3.0%) — to improve moisture retention."
+      ],
+      "regional_conclusion": "Bugweri has near-ideal pH (mean 6.00) and no salinity, so productivity is limited by severe multi-nutrient depletion (N, P, K) and lower moisture retention on sandy loams. Integrated NPK fertilization (17:17:17 / 20:10:10 + CAN + MOP) paired with heavy organic mulching is the top priority."
+    },
+    "OYAM": {
+      "name": "Oyam",
+      "region_report_name": "Gulu / Northern Region (Oyam, Amuru, Nwoya)",
+      "report_ref": "JEL/MAK_AI/26/302-400",
+      "issue_no": "003",
+      "issued_date": "11/11/2026",
+      "subregion": "Acholi / Lango (Northern)",
+      "lat": 2.2610,
+      "lon": 32.4000,
+      "main_crops": ["Maize", "Beans", "Soybeans", "Cassava"],
+      "default_crop": "Maize",
+      "lime_ph_threshold": 5.5,
+      "ideal_ph_by_crop": {
+        "Maize": [5.5, 7.2],
+        "Beans": [5.5, 7.0],
+        "Soybeans": [5.5, 7.0],
+        "Cassava": [5.5, 6.5]
+      },
+      "lab_interpretations": [
+        "Soil pH & Salinity: Mean pH 5.65 (range 5.33–6.08) with 78% ≥ 5.5, broadly suitable for maize, beans, soybeans, and cassava. 100% optimal EC (<300 uS/cm, mean 55.7 uS/cm) — zero salinity stress.",
+        "Macronutrients (N, P, K): Universal N deficiency (100% low, mean 13.5 mg/kg), 85.4% low P (mean 13.3 mg/kg, with isolated high-P plots), and severe K depletion — 95.1% low K (mean 55.1 mg/kg).",
+        "Organic Matter, Moisture & Texture: Healthy OM (mean 4.23%, 82.9% ≥3.0%). Dominated by Sandy Clay (SC) and SCL, giving the highest moisture (15.3%) in Northern Uganda."
+      ],
+      "lab_recommendations": [
+        "Maize: Apply 50 kg/acre of NPK (17:17:17) or TSP blended with 25 kg/acre of MOP at planting, then top-dress with 50 kg/acre of CAN at knee height (4–5 weeks). Omit P on high-P plots.",
+        "Beans & Soybeans: Apply 40–50 kg/acre of TSP or SSP plus 20 kg/acre of MOP at planting; coat soybean seeds with Rhizobium inoculant. Broadcast agricultural lime 2–3 weeks before planting on plots with pH < 5.5.",
+        "Cassava: Apply 50 kg/acre of NPK (17:17:17) plus 30–40 kg/acre of MOP at 1–2 months after planting — high K is critical in Oyam (mean 55.1 mg/kg) for tuber bulking and starch accumulation."
+      ],
+      "regional_conclusion": "Oyam soils have favorable pH (78% ≥ 5.5), healthy organic matter, and zero salinity, but face universal N deficiency (100%) and extreme K depletion (95.1% low). Complete NPK plus potassium-focused fertilization (MOP) and legume inoculation deliver immediate yield gains."
+    },
+    "AMURU": {
+      "name": "Amuru",
+      "region_report_name": "Gulu / Northern Region (Oyam, Amuru, Nwoya)",
+      "report_ref": "JEL/MAK_AI/26/302-400",
+      "issue_no": "003",
+      "issued_date": "11/11/2026",
+      "subregion": "Acholi / Lango (Northern)",
+      "lat": 2.8067,
+      "lon": 31.8658,
+      "main_crops": ["Maize", "Beans", "Soybeans", "Cassava"],
+      "default_crop": "Maize",
+      "lime_ph_threshold": 5.5,
+      "ideal_ph_by_crop": {
+        "Maize": [5.5, 7.2],
+        "Beans": [5.5, 7.0],
+        "Soybeans": [5.5, 7.0],
+        "Cassava": [5.5, 6.5]
+      },
+      "lab_interpretations": [
+        "Soil pH & Salinity: Highest acidity in the Northern cluster (mean 5.44, range 4.96–6.30), with 61.5% below pH 5.5 — restricting phosphorus availability and impairing biological nitrogen fixation in beans and soybeans. EC is 100% optimal (<300 uS/cm, mean 44.8 uS/cm).",
+        "Macronutrients (N, P, K): All three primary nutrients are heavily depleted — 100% low N (mean 15.2 mg/kg), 94.9% low P (mean 7.12 mg/kg, lowest district P average), and 74.4% low K (mean 85.2 mg/kg).",
+        "Organic Matter & Texture: Mean OM 3.48% with 33.3% falling low (<3.0%). Medium-to-heavy textures (SCL, SC, CL) maintain moderate moisture (12.1%)."
+      ],
+      "lab_recommendations": [
+        "Agricultural Liming: Apply lime on acidic plots (pH < 5.5) 2–4 weeks before planting (or mix Calcigrow lime with fertilizer at planting) to unlock bound phosphorus and enable legume nodulation.",
+        "Organic Matter: Incorporate 2–4 tons/acre of compost or farmyard manure on low-OM plots (<3.0%).",
+        "Maize: Apply 50 kg/acre of TSP (prioritizing severe P deficiency) plus 20–25 kg/acre of MOP at planting, followed by 50 kg/acre of NPK 25:5:5 at knee height.",
+        "Beans & Soybeans: Lime first, apply 50 kg/acre of TSP at planting, and inoculate soybean seed with Rhizobium.",
+        "Cassava: Plant on ridges in heavier clay loam plots to prevent waterlogging; apply 50 kg/acre of NPK (17:17:17) at early canopy establishment."
+      ],
+      "regional_conclusion": "Amuru requires immediate agricultural liming (61.5% < pH 5.5) alongside heavy phosphorus build-up (95% low, mean 7.1 mg/kg) and organic matter replenishment (33% low OM)."
+    },
+    "NWOYA": {
+      "name": "Nwoya",
+      "region_report_name": "Gulu / Northern Region (Oyam, Amuru, Nwoya)",
+      "report_ref": "JEL/MAK_AI/26/302-400",
+      "issue_no": "003",
+      "issued_date": "11/11/2026",
+      "subregion": "Acholi / Lango (Northern)",
+      "lat": 2.6333,
+      "lon": 32.0000,
+      "main_crops": ["Maize", "Beans", "Soybeans", "Cassava"],
+      "default_crop": "Maize",
+      "lime_ph_threshold": 5.5,
+      "ideal_ph_by_crop": {
+        "Maize": [5.5, 7.2],
+        "Beans": [5.5, 7.0],
+        "Soybeans": [5.5, 7.0],
+        "Cassava": [5.5, 6.5]
+      },
+      "lab_interpretations": [
+        "Soil pH & Salinity: Most uniform, favorable soil reaction in Northern Uganda (mean 5.67, range 5.45–5.90; 95% in 5.50–5.90). 100% optimal EC (<300 uS/cm, mean 54.1 uS/cm).",
+        "Macronutrients (N, P, K): Severe multi-nutrient depletion — 100% low N (mean 14.7 mg/kg), 85% low P (mean 10.3 mg/kg), and 85% low K (mean 70.0 mg/kg).",
+        "Organic Matter, Moisture & Texture: Strong OM (mean 4.36%, 90% ≥3.0%). Sandy Clay (SC) dominates, though moisture is lowest in the Northern cluster (11.5%, 4 plots <9%)."
+      ],
+      "lab_recommendations": [
+        "Maize: Apply 50 kg/acre of NPK (17:17:17) at planting and top-dress with 50 kg/acre of CAN or Urea when soil moisture is adequate. Use tied ridges or retention ditches on drier plots (<9% moisture) for water capture.",
+        "Beans & Soybeans: No general liming needed (mean pH 5.67; lime lightly only where pH < 5.5). Apply 40–50 kg/acre of TSP/SSP plus 20 kg/acre of MOP at planting, and inoculate soybean seed with Rhizobium.",
+        "Cassava: Apply 50 kg/acre of NPK (17:17:17) plus 25 kg/acre of MOP at 4–6 weeks after planting; add manure on isolated sandy, low-OM plots."
+      ],
+      "regional_conclusion": "Nwoya benefits from ideal soil pH (95% in 5.5–5.9) and strong organic matter (90% ≥3.0%), making balanced NPK fertilization, Rhizobium legume inoculation, and tied-ridge moisture conservation the primary yield drivers."
+    },
+    "MBD": {
+      "name": "Mubende",
+      "region_report_name": "Mubende Corridor (Mubende, Kyegegwa, Kassanda)",
+      "report_ref": "JEL/MAK_AI/26/402-501",
+      "issue_no": "003",
+      "issued_date": "14/11/2026",
+      "subregion": "Central Corridor",
+      "lat": 0.5585,
+      "lon": 31.3949,
+      "main_crops": ["Coffee", "Maize", "Beans"],
+      "default_crop": "Coffee",
+      "lime_ph_threshold": 5.0,
+      "ideal_ph_by_crop": {
+        "Coffee": [5.0, 6.0],
+        "Maize": [5.5, 7.2],
+        "Beans": [5.5, 7.0]
+      },
+      "lab_interpretations": [
+        "Soil pH: Most severe and widespread acidity in the Mubende corridor (range 4.30–5.70; all sampled fields acidic, majority strongly acidic <5.0), restricting root growth, locking up P, and raising Al/Mn toxicity risk.",
+        "Electrical Conductivity: Mostly below 300 uS/cm (no general salinity; one localized reading at 699 uS/cm).",
+        "Nitrate Nitrogen & Phosphorus: Nearly universal depletion — 44/46 low N (2.79–21.6 mg/kg) and 43/46 low P (1.4–42.2 mg/kg), worsened by P fixation in acidic soil.",
+        "Potassium: Highly variable (7.7–299.6 mg/kg: 24 low, 5 optimum, 4 high, 13 excessive) — requires field-specific rather than blanket K fertilization.",
+        "Organic Matter & Texture: Variable OM (10 low, 22 optimum, 13 high/excessive); SC and SL textures require erosion control, OM management, and split fertilization."
+      ],
+      "lab_recommendations": [
+        "Coffee — Liming & P: Prioritize fields with pH < 5.0 with Calcigrow or dolomitic lime broadcast under the canopy. Apply TSP 46% P or Yara Microp 29% in a shallow root-zone band (liming boosts P efficiency).",
+        "Coffee — Split N & Selective K: Apply CAN 26% in split doses (avoid single large doses on sandy soils); apply MOP 60% K ONLY on low-K fields (omit where K is high/excessive).",
+        "Maize: Apply basal TSP 46% P or NPK Panda Power 25% at planting, split-apply CAN or NPK 25:5:5 after weeding, and apply MOP/SOP 50% K only on low-K plots; lime strongly acidic fields before planting.",
+        "Beans: Correct severe acidity before planting (beans are acid-sensitive), apply TSP 46% P or SSP 20% avoiding seed contact, inoculate with Rhizobium, and add MOP only on low-K fields.",
+        "Soil & Water Conservation: Mulch with coffee husks/grass leaving space around stems, apply well-decomposed manure, and use contour grass strips/trenches on sloping fields."
+      ],
+      "regional_conclusion": "Mubende has severe, widespread acidity (all samples < 5.7) alongside near-universal N and P deficits, while K varies from deficient to excessive. Priority actions are liming (<5.0), P+N build-up, and field-specific K management."
+    },
+    "KYG": {
+      "name": "Kyegegwa",
+      "region_report_name": "Mubende Corridor (Mubende, Kyegegwa, Kassanda)",
+      "report_ref": "JEL/MAK_AI/26/402-501",
+      "issue_no": "003",
+      "issued_date": "14/11/2026",
+      "subregion": "Tooro / Central Corridor",
+      "lat": 0.4818,
+      "lon": 31.0550,
+      "main_crops": ["Coffee", "Maize", "Beans"],
+      "default_crop": "Coffee",
+      "lime_ph_threshold": 5.0,
+      "ideal_ph_by_crop": {
+        "Coffee": [5.0, 6.0],
+        "Maize": [5.5, 7.2],
+        "Beans": [5.5, 7.0]
+      },
+      "lab_interpretations": [
+        "Soil pH: Localized acidity (range 4.29–6.49), less severe than Mubende; fields near pH 6.0–6.5 do not require routine liming.",
+        "Electrical Conductivity: 100% below 300 uS/cm (127–255 uS/cm) — no salinity constraint.",
+        "Nitrate Nitrogen: Widest contrast in the dataset (6.27–96.7 mg/kg: 13 low, 5 optimum, 9 high/excessive) — blanket N fertilization is inappropriate!",
+        "Available Phosphorus: Widespread deficiency (24/27 low, 0.6–90.8 mg/kg), but 2 excessive fields need zero P.",
+        "Potassium: Highly contrasted (53.7–405 mg/kg: 9 low, 7 optimum, 11 high/excessive) — must be field-specific.",
+        "Organic Matter & Texture: Satisfactory OM (3.2–5.6%, zero low samples); SC, CL, and SCL dominate."
+      ],
+      "lab_recommendations": [
+        "Field-Specific Management Only (No Blanket Fertilizers): Because N and K range from deficient to excessive across Kyegegwa, base all fertilizer decisions strictly on each field's soil test.",
+        "Liming: Lime only acidic fields (<pH 5.0); do NOT routinely lime near-neutral fields (pH 6.0–6.5).",
+        "Phosphorus: Apply localized P (TSP/Yara Microp) to low-P fields for coffee, maize, and beans; omit P on excessive fields.",
+        "Nitrogen & Potassium: Split-apply N (CAN) only on low-N fields (omit/reduce on high/excessive-N plots to avoid delayed ripening); apply K (MOP) strictly on low-K fields.",
+        "Beans: Prioritize P at planting and Rhizobium seed inoculation; avoid routine mineral N on beans."
+      ],
+      "regional_conclusion": "Kyegegwa shows extreme field-to-field nutrient contrasts (from deficient to excessive N and K) with localized acidity and widespread low P. Sample-specific fertilization is essential to avoid over-fertilizing high/excessive gardens."
+    },
+    "KSD": {
+      "name": "Kassanda",
+      "region_report_name": "Mubende Corridor (Mubende, Kyegegwa, Kassanda)",
+      "report_ref": "JEL/MAK_AI/26/402-501",
+      "issue_no": "003",
+      "issued_date": "14/11/2026",
+      "subregion": "Central Corridor",
+      "lat": 0.4333,
+      "lon": 31.8333,
+      "main_crops": ["Coffee", "Maize", "Beans"],
+      "default_crop": "Coffee",
+      "lime_ph_threshold": 5.0,
+      "ideal_ph_by_crop": {
+        "Coffee": [5.0, 6.0],
+        "Maize": [5.5, 7.2],
+        "Beans": [5.5, 7.0]
+      },
+      "lab_interpretations": [
+        "Soil pH: Generally acidic (range 4.68–6.74), less severe than Mubende; prioritize fields <pH 5.0 and avoid liming fields >pH 6.0.",
+        "Electrical Conductivity: 25/27 below 300 uS/cm, but 2 sandy low-OM fields (KSD 24/25) had elevated EC (888–1,156 uS/cm) warranting site checks for fertilizer/manure/ash accumulation.",
+        "Available Phosphorus: Most widespread constraint — 24/27 samples low (0.9–26.6 mg/kg).",
+        "Nitrate Nitrogen & Potassium: Variable — 15/27 low N (11 optimum, 1 high) and 10/27 low K (9 optimum, 8 high/excessive).",
+        "Organic Matter & Texture: Generally strong OM (1.0–8.0%, 24/27 ≥3.0%) with SC/CL/SCL textures, except isolated sandy low-OM plots prone to leaching."
+      ],
+      "lab_recommendations": [
+        "Liming: Correct acidity on fields below pH 5.0; do not lime fields above pH 6.0.",
+        "Phosphorus (Top Priority): Apply localized root-zone P (TSP/Yara Microp) on the many low-P fields for coffee, maize, and beans.",
+        "Targeted N & K: Use split N applications on low-N fields (reduce/omit on optimum/high-N plots); apply K (MOP) strictly on low-K fields.",
+        "Beans: Apply P at planting + Rhizobium inoculant; avoid heavy mineral N which suppresses nodulation.",
+        "Elevated-EC / Sandy Plots: Investigate salt/ash source before fertilizing, rehabilitate with compost/manure/mulch, and use smaller split doses; use contour barriers on slopes."
+      ],
+      "regional_conclusion": "Kassanda is widely deficient in phosphorus (89% low) with moderate acidity and variable N and K. Localized P placement, selective liming (<5.0), and careful rehabilitation of sandy/elevated-EC plots are the key priorities."
+    },
+    "BUS": {
+      "name": "Bushenyi",
+      "region_report_name": "Bushenyi / Ankole Region (Bushenyi, Mitooma, Rubirizi)",
+      "report_ref": "JEL/MAK_AI/26/502-601",
+      "issue_no": "003",
+      "issued_date": "14/11/2026",
+      "subregion": "Ankole (Western)",
+      "lat": -0.5417,
+      "lon": 30.1869,
+      "main_crops": ["Bananas", "Coffee"],
+      "default_crop": "Coffee",
+      "lime_ph_threshold": 5.0,
+      "ideal_ph_by_crop": {
+        "Coffee": [5.0, 6.0],
+        "Bananas": [5.6, 7.0]
+      },
+      "lab_interpretations": [
+        "Soil pH: 90% of samples are below 5.0 (mean ~4.5) — the #1 constraint in Bushenyi! Severe acidity fixes phosphorus, causes N loss, and triggers Aluminium toxicity on coffee roots.",
+        "Electrical Conductivity: Low to optimum (mean 185 uS/cm) — no salinity problem (only BUS 39 at 770 uS/cm suggests localized fertilizer/ash dumping).",
+        "Moisture & Organic Matter: Good water holding and optimum-to-high OM (mean 4.5%, range 2.3–7.4%), which helps buffer acidity.",
+        "Nitrate Nitrogen: Most limiting nutrient after acidity (~65% low <20 mg/kg), causing yellowing leaves and poor cherry formation.",
+        "Phosphorus: Variable and mostly low (~60% <20 mg/kg), limiting root growth and flowering (isolated high-P plots from past manure).",
+        "Potassium: ~55% low (<100 mg/kg) — critical for banana bunch size and filling.",
+        "Texture: Mainly SCL, SC, and CL — holds water/nutrients well for coffee & bananas but needs mulching to prevent compaction and slope erosion."
+      ],
+      "lab_recommendations": [
+        "Urgent Liming (Coffee & Banana Intercrop): Apply agricultural lime 2 months before planting/fertilizing to raise pH from ~4.5 to 5.5–6.0; apply higher rates on extreme acidic fields (<pH 4.2).",
+        "Phosphorus: Apply TSP or DAP at 40 kg P2O5/ha/year where P < 20 mg/kg — place in planting hole or ring, NOT broadcast.",
+        "Nitrogen (Coffee): Apply CAN at 150 kg N/ha/year split 50% at start of rains (March) and 50% in September. For young coffee (<2 yrs), apply 50 g CAN/tree/season.",
+        "Potassium (Coffee vs. Banana): Coffee needs MOP at 120 kg K2O/ha/year in 2 splits; Bananas need higher K — apply MOP 200 kg K2O/ha/year or 300 g MOP/mat/season + wood ash (plus 100 kg N/ha/year via manure + CAN).",
+        "Organic Matter & Mulching: Apply 10–15 tons/ha well-rotted cow/goat manure (or 5 kg/coffee tree + 10 kg/banana mat/year) and mulch with banana leaves/grass to prevent slope erosion."
+      ],
+      "regional_conclusion": "Extreme soil acidity (90% < pH 5.0, mean 4.5) is the #1 yield barrier in Bushenyi, followed by N (65% low), P (60% low), and K (55% low). Heavy pre-season liming followed by split CAN, ring-placed TSP, and high-K banana nutrition (MOP + manure) is essential."
+    },
+    "MT": {
+      "name": "Mitooma",
+      "region_report_name": "Bushenyi / Ankole Region (Bushenyi, Mitooma, Rubirizi)",
+      "report_ref": "JEL/MAK_AI/26/502-601",
+      "issue_no": "003",
+      "issued_date": "14/11/2026",
+      "subregion": "Ankole (Western)",
+      "lat": -0.6167,
+      "lon": 30.0500,
+      "main_crops": ["Bananas", "Coffee"],
+      "default_crop": "Coffee",
+      "lime_ph_threshold": 5.0,
+      "ideal_ph_by_crop": {
+        "Coffee": [5.0, 6.0],
+        "Bananas": [5.6, 7.0]
+      },
+      "lab_interpretations": [
+        "Soil pH: Mean 4.8 — 70% of samples are below the coffee optimum (5.0–6.0), with strongly acidic fields down to pH 4.03.",
+        "Electrical Conductivity: Mean 195 uS/cm — no salinity (2 localized outliers at 591–656 uS/cm from recent fertilizer/animal waste).",
+        "Moisture & Organic Matter: Optimum moisture (mean 16.5%) and generally optimum OM (mean 4.1%), except isolated severely depleted plots (e.g., MT 02 at 0.3% OM).",
+        "Nitrate Nitrogen: 70% low (<20 mg/kg, mean ~17 mg/kg).",
+        "Phosphorus: Very variable (5.9–172 mg/kg), 60% low with several high-P fields from prior fertilization.",
+        "Potassium: Low to optimum (mean 115 mg/kg, 45% low).",
+        "Texture: SC, Sandy Loam (SL), and CL — faster-draining SL soils require more frequent manure, mulching, and split N."
+      ],
+      "lab_recommendations": [
+        "Liming: Apply agricultural lime at 1.5–2.5 tons/ha to raise pH to 5.5–6.0 (use 2.5 tons/ha where pH < 4.3).",
+        "Coffee: Apply NPK 17:17:17 at 250 kg/ha/year split across 2 seasons + 60 kg/ha extra MOP where K < 100 mg/kg.",
+        "Bananas: Apply MOP 180 kg K2O/ha/year + 10 kg manure/mat; mulch heavily on faster-draining Sandy Loam soils.",
+        "Nitrogen & Phosphorus: Split-apply Urea (120 kg N/ha/year — never all at once on SL soils to prevent leaching); where P < 20 mg/kg, apply TSP 100 kg/ha/year in the hole covered with soil.",
+        "Rehabilitation & Conservation: On severely degraded low-OM plots (<1% OM), delay coffee planting and apply 20 tons/ha manure + Mucuna/Lablab cover crop for 1 season; use terracing/contour bunds on slopes."
+      ],
+      "regional_conclusion": "Mitooma's main constraints are strong acidity (70% < 5.0, mean 4.8), N deficiency (70% low), and P deficiency (60% low), with faster leaching on Sandy Loam slopes. Liming (1.5–2.5 tons/ha), split NPK 17:17:17 + Urea, hole-placed TSP, and contour bunds are key."
+    },
+    "RUB": {
+      "name": "Rubirizi",
+      "region_report_name": "Bushenyi / Ankole Region (Bushenyi, Mitooma, Rubirizi)",
+      "report_ref": "JEL/MAK_AI/26/502-601",
+      "issue_no": "003",
+      "issued_date": "14/11/2026",
+      "subregion": "Ankole (Western)",
+      "lat": -0.2667,
+      "lon": 30.1000,
+      "main_crops": ["Bananas", "Coffee"],
+      "default_crop": "Coffee",
+      "lime_ph_threshold": 5.0,
+      "ideal_ph_by_crop": {
+        "Coffee": [5.0, 6.0],
+        "Bananas": [5.6, 7.0]
+      },
+      "lab_interpretations": [
+        "Soil pH: Best pH in Ankole (mean 6.1, range 4.34–7.70) — 75% sit in the optimum 5.5–7.0 range for coffee & bananas. Only 3 acidic fields (<5.0) need lime; do NOT lime fields >6.5.",
+        "Electrical Conductivity: Optimum (mean 180 uS/cm) — no salinity.",
+        "Moisture Content: Optimum to high (mean ~22%, up to 30%) — strong water holding, though plots >25% risk waterlogging for coffee roots.",
+        "Nitrate Nitrogen: 85% low (<20 mg/kg, mean 14 mg/kg) — N is the #1 fertilizer need in Rubirizi even though pH is excellent!",
+        "Phosphorus: Naturally rich/volcanic (mean ~80 mg/kg, up to 412 mg/kg; 60%+ optimum/high/excess). Do NOT apply P where P > 40 mg/kg — it wastes money and locks up Zinc!",
+        "Potassium & Organic Matter: Best K in Ankole (mean ~145 mg/kg) and excellent OM (mean ~6.2%, 3.1–8.9%) — maintain via manure and mulching."
+      ],
+      "lab_recommendations": [
+        "Liming: Do NOT apply general lime (especially where pH > 6.5). Lime ONLY isolated acidic plots (<pH 5.0) at 1.0–1.5 tons/ha.",
+        "Coffee (Nitrogen Focus): Apply CAN at 150 kg N/ha/year in 2 splits; apply MOP (80 kg K2O/ha/year) ONLY where K < 100 mg/kg. Apply NO phosphorus fertilizer where P > 40 mg/kg (prevents Zinc lock-up).",
+        "Bananas: Apply MOP 150 kg K2O/ha/year + 10 kg manure/mat and maintain mulching.",
+        "Organic Matter: Maintain 10 tons/ha/year manure and do NOT burn crop residues.",
+        "Drainage Management: On wet fields with moisture > 25%, improve drainage or plant coffee on raised beds to prevent root waterlogging."
+      ],
+      "regional_conclusion": "Rubirizi has naturally fertile volcanic soils with ideal pH (mean 6.1), high OM (6.2%), and abundant P & K, so general liming and blanket P fertilization waste money and risk Zinc lock-up. Prioritize split Nitrogen (CAN 150 kg N/ha/yr), selective K for bananas, and drainage on high-moisture (>25%) plots."
+    }
+  }
+}
